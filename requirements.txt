@@ -6,3 +6,4 @@ pyjwt
 pwdlib
 pwdlib[argon2]
 psycopg2
+psycopg

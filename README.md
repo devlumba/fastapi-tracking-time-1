@@ -1,6 +1,6 @@
 kaiser-workingground.ru
 
-# Рабочий проект FastAPI, готовый к deploy'ю на reg.ru. 
+# Рабочий проект FastAPI, готовый к deployment'у на reg.ru / любом другом хостинге. 
 
 Немного подробнее написал про сам деплой тут https://ru.stackoverflow.com/a/1625572/776077 .
 
@@ -33,7 +33,17 @@ Example of a proper .env file:
 you'd also need to change ENVIRONMENT to "production" for a proper functionality in production.
 
 
-PSQL/SQLAlchemy - для SQLAlchemy в .env файле ссылка на дб должна быть такая: `DATABASE_URL="sqlite:///database.db"`. 
+PSQL/SQLAlchemy - для SQLAlchemy в `.env` файле ссылка на дб должна быть такая: `DATABASE_URL="sqlite:///database.db"`. 
 Для postgresql ссылка такая: `DATABASE_URL="postgresql://USERNAME:PASSWORD@postgres:5432/DBNAME"`.
 
 используя `compose.yaml`(Docker Compose) можно начать работу с postgresql без заморочек. 
+
+
+
+# Docker Compose 
+## Настройка PostgreSQL
+
+Юзернейм и пароль для датабазы находятся в `/secrets/`. Если вы их там меняете, то необходимо также
+поменять их в `.env` Файле. 
+
+В `.env` файле 2я строка закомментирована, чтобы показать, какая часть адреса чем является(юзернейм, пароль, имя контейнера).
